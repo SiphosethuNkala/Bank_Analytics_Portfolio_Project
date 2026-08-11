@@ -1,0 +1,201 @@
+CustomerID,FirstName,LastName,Age,Province,Segment,JoinDate,CreditScore
+1,Amahle,Mokoena,20,Free State,Retail,2019-07-26,638
+2,Musa,Skosana,24,Mpumalanga,Retail,2019-01-19,515
+3,Ayanda,Sithole,51,Gauteng,Private Banking,2026-01-11,583
+4,Nomvula,Maseko,56,Free State,Student,2018-01-27,558
+5,Sizwe,Zulu,63,Mpumalanga,Retail,2019-09-29,683
+6,Zanele,Khumalo,43,Western Cape,Retail,2021-11-09,799
+7,Katlego,Molefe,70,Gauteng,Business Banking,2024-01-06,794
+8,Sipho,Skosana,37,Limpopo,Private Banking,2025-11-25,793
+9,Sipho,Dlamini,61,Eastern Cape,Business Banking,2018-11-23,760
+10,Mpho,Molefe,48,Limpopo,Retail,2021-12-26,507
+11,Ayanda,Molefe,63,Western Cape,Private Banking,2019-12-02,584
+12,Dineo,Mthembu,36,Northern Cape,Retail,2021-08-21,635
+13,Andile,Dlamini,33,Gauteng,Student,2022-07-02,643
+14,Zodwa,Ndlovu,32,North West,Retail,2025-03-18,711
+15,Dineo,Nkosi,35,KwaZulu-Natal,Retail,2024-04-18,505
+16,Karabo,Cele,44,Limpopo,Retail,2019-07-21,613
+17,Refilwe,Buthelezi,24,Gauteng,Student,2019-09-19,538
+18,Karabo,Mokwena,23,Mpumalanga,Retail,2023-04-02,535
+19,Refilwe,Molefe,54,Gauteng,Business Banking,2019-04-15,603
+20,Tshepo,Ndlovu,26,Free State,Retail,2023-02-02,548
+21,Thabo,Molefe,51,KwaZulu-Natal,Retail,2019-03-12,702
+22,Amahle,Mnguni,57,Eastern Cape,Retail,2019-10-24,594
+23,Vusi,Mnguni,19,Limpopo,Retail,2019-04-04,816
+24,Andile,Mabaso,34,Gauteng,Retail,2024-05-12,570
+25,Sipho,Khumalo,65,North West,Student,2023-12-22,654
+26,Sibusiso,Skosana,29,Free State,Retail,2024-10-20,603
+27,Karabo,Mahlangu,53,Eastern Cape,Business Banking,2022-06-23,780
+28,Dineo,Mnguni,47,Western Cape,Retail,2018-09-20,646
+29,Bongani,Nkala,56,Northern Cape,Retail,2020-06-21,791
+30,Naledi,Sithole,23,Gauteng,Student,2018-10-18,656
+31,Refilwe,Sithole,36,North West,Retail,2019-06-26,618
+32,Zodwa,Buthelezi,34,North West,Student,2020-02-19,466
+33,Zanele,Mokoena,61,Mpumalanga,Retail,2022-08-11,507
+34,Thandeka,Mokoena,22,Mpumalanga,Business Banking,2019-03-24,679
+35,Nomvula,Mahlangu,31,Northern Cape,Retail,2022-09-25,690
+36,Boitumelo,Khumalo,47,Northern Cape,Retail,2025-04-25,741
+37,Vusi,Nkala,24,Eastern Cape,Retail,2023-06-13,471
+38,Musa,Dlamini,29,Mpumalanga,Retail,2022-05-19,671
+39,Tshepo,Maseko,37,Mpumalanga,Business Banking,2026-03-12,764
+40,Lwazi,Buthelezi,28,Eastern Cape,Retail,2018-08-28,646
+41,Zodwa,Skosana,22,Limpopo,Retail,2024-07-20,450
+42,Refilwe,Zulu,22,Northern Cape,Retail,2020-02-01,679
+43,Sipho,Mokwena,23,Eastern Cape,Retail,2024-05-22,652
+44,Katlego,Khumalo,45,Northern Cape,Retail,2020-12-04,770
+45,Ayanda,Ndlovu,34,Free State,Retail,2025-07-14,589
+46,Rethabile,Khumalo,19,North West,Private Banking,2024-04-25,571
+47,Zanele,Khumalo,53,Eastern Cape,Retail,2019-06-27,819
+48,Musa,Sithole,42,Free State,Retail,2024-02-04,574
+49,Lwazi,Mabaso,58,Northern Cape,Retail,2024-03-21,609
+50,Musa,Nkosi,35,Western Cape,Student,2026-04-29,776
+51,Vusi,Nkosi,36,Free State,Private Banking,2026-01-18,574
+52,Boitumelo,Molefe,51,North West,Retail,2018-07-28,764
+53,Sipho,Tshabalala,36,Gauteng,Retail,2019-06-20,604
+54,Ntombi,Maseko,54,Mpumalanga,Private Banking,2019-04-04,596
+55,Sipho,Nkosi,53,Gauteng,Student,2024-07-13,559
+56,Naledi,Mabaso,42,Gauteng,Student,2020-05-10,619
+57,Thandeka,Sithole,61,Western Cape,Retail,2024-04-12,718
+58,Katlego,Nkosi,34,KwaZulu-Natal,Student,2019-12-27,588
+59,Musa,Tshabalala,20,KwaZulu-Natal,Business Banking,2021-09-22,668
+60,Thandeka,Sithole,36,KwaZulu-Natal,Business Banking,2019-03-19,559
+61,Mpho,Dlamini,49,Eastern Cape,Retail,2023-03-01,552
+62,Boitumelo,Sithole,33,Gauteng,Business Banking,2022-06-21,785
+63,Bongani,Molefe,23,Free State,Retail,2023-09-18,445
+64,Vusi,Ndlovu,20,Western Cape,Student,2020-12-05,799
+65,Kagiso,Cele,35,Gauteng,Retail,2022-11-15,560
+66,Karabo,Mokwena,51,Western Cape,Retail,2024-06-19,780
+67,Ayanda,Molefe,21,Mpumalanga,Retail,2024-01-15,567
+68,Ntombi,Mahlangu,42,Mpumalanga,Retail,2025-06-13,452
+69,Rethabile,Ndlovu,58,Limpopo,Business Banking,2019-05-26,635
+70,Palesa,Tshabalala,39,Mpumalanga,Business Banking,2024-03-20,575
+71,Lerato,Mahlangu,45,Mpumalanga,Business Banking,2019-12-14,593
+72,Vusi,Nkala,38,Free State,Retail,2024-07-03,599
+73,Katlego,Ndlovu,48,North West,Retail,2020-05-25,490
+74,Precious,Zulu,61,Western Cape,Retail,2025-06-12,638
+75,Amahle,Mokwena,40,Western Cape,Student,2026-06-04,657
+76,Precious,Mahlangu,28,Gauteng,Retail,2023-05-01,727
+77,Katlego,Khumalo,48,Mpumalanga,Student,2024-06-15,697
+78,Sibusiso,Mthembu,34,KwaZulu-Natal,Business Banking,2018-01-23,780
+79,Musa,Mokoena,68,Mpumalanga,Retail,2025-10-21,621
+80,Nomvula,Mokoena,48,KwaZulu-Natal,Student,2025-06-27,646
+81,Refilwe,Skosana,57,Limpopo,Student,2022-12-18,541
+82,Refilwe,Tshabalala,54,North West,Student,2026-05-05,556
+83,Boitumelo,Buthelezi,47,Free State,Business Banking,2025-02-24,623
+84,Sibusiso,Sithole,36,North West,Retail,2021-03-16,803
+85,Nomvula,Molefe,40,Limpopo,Student,2018-11-27,692
+86,Lwazi,Nkosi,64,Eastern Cape,Retail,2022-07-28,699
+87,Bongani,Skosana,48,Mpumalanga,Retail,2022-09-17,531
+88,Lwazi,Nkala,67,Mpumalanga,Retail,2021-12-11,748
+89,Palesa,Mthembu,45,Northern Cape,Business Banking,2024-02-15,709
+90,Sibusiso,Sithole,36,Mpumalanga,Retail,2022-05-12,467
+91,Bongani,Mthembu,65,KwaZulu-Natal,Student,2019-06-07,760
+92,Rethabile,Mthembu,56,Gauteng,Retail,2022-10-22,636
+93,Lerato,Maseko,30,Gauteng,Retail,2021-09-02,669
+94,Sizwe,Mthembu,36,Mpumalanga,Retail,2018-12-02,727
+95,Sibusiso,Nkala,66,Northern Cape,Retail,2021-12-04,655
+96,Amahle,Dlamini,67,Gauteng,Student,2020-03-27,683
+97,Andile,Nkala,58,KwaZulu-Natal,Retail,2023-04-24,593
+98,Ayanda,Maseko,63,Free State,Business Banking,2019-11-19,548
+99,Katlego,Mokwena,66,Western Cape,Business Banking,2019-11-02,691
+100,Thabo,Mabaso,55,Mpumalanga,Retail,2026-01-07,640
+101,Ayanda,Khumalo,56,Eastern Cape,Retail,2021-05-20,721
+102,Zanele,Cele,69,Gauteng,Retail,2022-10-21,551
+103,Thandeka,Radebe,23,Northern Cape,Private Banking,2018-02-21,747
+104,Zanele,Tshabalala,42,North West,Business Banking,2022-11-19,514
+105,Kagiso,Mnguni,60,Free State,Private Banking,2024-01-14,665
+106,Andile,Cele,36,Limpopo,Student,2018-12-21,550
+107,Tshepo,Maseko,34,North West,Private Banking,2025-06-29,634
+108,Boitumelo,Ndlovu,30,North West,Retail,2020-11-24,664
+109,Bongani,Molefe,57,Free State,Private Banking,2023-10-18,686
+110,Ntombi,Tshabalala,50,Northern Cape,Business Banking,2025-09-29,637
+111,Sibusiso,Buthelezi,47,Gauteng,Retail,2020-06-26,594
+112,Thandeka,Cele,42,North West,Private Banking,2021-11-09,687
+113,Karabo,Skosana,40,Limpopo,Business Banking,2021-01-14,627
+114,Ntombi,Mahlangu,39,Western Cape,Business Banking,2025-09-27,711
+115,Kagiso,Mahlangu,32,North West,Retail,2024-08-11,758
+116,Palesa,Mokoena,31,Free State,Retail,2020-01-05,633
+117,Palesa,Nkala,64,Northern Cape,Retail,2018-07-06,762
+118,Lwazi,Nkosi,59,North West,Retail,2018-02-20,631
+119,Zodwa,Mabaso,49,North West,Retail,2020-01-26,717
+120,Boitumelo,Buthelezi,26,Western Cape,Retail,2018-10-31,635
+121,Zodwa,Dlamini,28,KwaZulu-Natal,Student,2021-05-29,708
+122,Vusi,Tshabalala,57,Eastern Cape,Business Banking,2022-04-08,684
+123,Dineo,Maseko,38,Mpumalanga,Retail,2024-12-18,850
+124,Zanele,Mahlangu,59,Eastern Cape,Retail,2018-11-29,734
+125,Kagiso,Sithole,30,Northern Cape,Retail,2018-01-11,534
+126,Sibusiso,Mabaso,21,Eastern Cape,Retail,2021-03-04,724
+127,Lwazi,Maseko,23,Eastern Cape,Student,2025-01-04,512
+128,Ayanda,Tshabalala,26,Northern Cape,Retail,2019-09-03,563
+129,Rethabile,Molefe,28,Western Cape,Retail,2021-06-13,511
+130,Rethabile,Mabaso,47,Western Cape,Retail,2021-05-30,555
+131,Lwazi,Mthembu,36,Northern Cape,Retail,2022-11-29,672
+132,Karabo,Ndlovu,57,Free State,Retail,2020-07-26,662
+133,Thandeka,Cele,56,Gauteng,Student,2025-07-16,701
+134,Sizwe,Zulu,49,Northern Cape,Business Banking,2021-02-13,543
+135,Kagiso,Cele,46,North West,Student,2023-04-10,603
+136,Thandeka,Mokoena,29,Limpopo,Retail,2023-07-23,716
+137,Palesa,Mthembu,67,Northern Cape,Retail,2018-12-27,618
+138,Sizwe,Mthembu,51,Gauteng,Business Banking,2024-02-01,723
+139,Dineo,Tshabalala,22,Eastern Cape,Retail,2024-12-25,655
+140,Sizwe,Dlamini,32,Free State,Retail,2021-03-25,523
+141,Dineo,Buthelezi,26,Gauteng,Student,2024-10-29,693
+142,Palesa,Skosana,19,Northern Cape,Retail,2020-07-09,515
+143,Andile,Mokoena,48,Western Cape,Private Banking,2019-09-23,507
+144,Refilwe,Molefe,45,North West,Student,2020-09-25,651
+145,Dineo,Skosana,28,Mpumalanga,Retail,2024-09-21,465
+146,Boitumelo,Khumalo,36,Mpumalanga,Retail,2023-09-11,640
+147,Tshepo,Nkala,37,Free State,Student,2024-07-03,754
+148,Lerato,Maseko,53,North West,Retail,2024-03-10,649
+149,Sizwe,Skosana,43,North West,Student,2020-02-12,716
+150,Mpho,Sithole,68,Mpumalanga,Retail,2026-05-09,641
+151,Sibusiso,Mthembu,43,KwaZulu-Natal,Retail,2018-06-01,813
+152,Bongani,Mokoena,47,Western Cape,Retail,2023-02-15,816
+153,Thabo,Nkosi,45,KwaZulu-Natal,Retail,2020-12-21,576
+154,Amahle,Khumalo,40,Northern Cape,Retail,2021-07-21,767
+155,Amahle,Buthelezi,53,Gauteng,Private Banking,2020-08-19,512
+156,Nomvula,Khumalo,46,Western Cape,Business Banking,2025-11-23,501
+157,Boitumelo,Mokoena,47,KwaZulu-Natal,Business Banking,2018-04-29,803
+158,Palesa,Radebe,42,Mpumalanga,Retail,2023-12-16,695
+159,Karabo,Cele,62,KwaZulu-Natal,Retail,2018-11-20,581
+160,Thandeka,Sithole,50,KwaZulu-Natal,Retail,2025-02-25,593
+161,Tshepo,Maseko,35,Gauteng,Student,2023-03-21,760
+162,Kagiso,Khumalo,47,Limpopo,Student,2021-05-10,571
+163,Amahle,Tshabalala,63,Free State,Retail,2021-05-22,677
+164,Sibusiso,Mokoena,34,Mpumalanga,Private Banking,2024-06-12,734
+165,Palesa,Mabaso,20,Mpumalanga,Retail,2024-05-07,753
+166,Naledi,Mokwena,66,North West,Student,2021-03-18,532
+167,Sizwe,Sithole,57,Limpopo,Retail,2020-02-18,551
+168,Ntombi,Nkosi,59,Western Cape,Student,2025-04-01,556
+169,Naledi,Mabaso,69,North West,Retail,2022-02-03,645
+170,Palesa,Ndlovu,66,Mpumalanga,Retail,2019-06-26,611
+171,Precious,Skosana,42,Northern Cape,Retail,2021-01-21,683
+172,Andile,Buthelezi,70,Free State,Business Banking,2021-10-19,589
+173,Precious,Mokoena,48,Western Cape,Retail,2020-07-13,742
+174,Mpho,Skosana,42,Western Cape,Business Banking,2018-02-27,538
+175,Tshepo,Skosana,26,North West,Retail,2026-05-26,594
+176,Andile,Radebe,25,Eastern Cape,Retail,2024-12-12,544
+177,Musa,Skosana,39,Eastern Cape,Private Banking,2025-02-15,738
+178,Palesa,Tshabalala,26,KwaZulu-Natal,Retail,2018-06-02,473
+179,Palesa,Buthelezi,26,Western Cape,Retail,2024-01-11,715
+180,Thandeka,Skosana,45,KwaZulu-Natal,Student,2025-05-06,724
+181,Zanele,Buthelezi,58,Mpumalanga,Student,2021-02-19,734
+182,Dineo,Maseko,34,Limpopo,Retail,2025-09-09,667
+183,Nokuthula,Skosana,60,Limpopo,Retail,2021-02-04,666
+184,Boitumelo,Maseko,24,Eastern Cape,Private Banking,2024-09-11,692
+185,Thabo,Dlamini,69,Limpopo,Retail,2019-05-31,664
+186,Andile,Skosana,32,Eastern Cape,Student,2020-08-12,590
+187,Bongani,Nkosi,69,Gauteng,Retail,2019-08-16,761
+188,Precious,Zulu,26,Gauteng,Retail,2022-01-07,641
+189,Precious,Sithole,56,Limpopo,Retail,2020-12-22,790
+190,Refilwe,Mokoena,66,Western Cape,Retail,2022-01-22,697
+191,Refilwe,Cele,25,North West,Retail,2024-11-24,801
+192,Boitumelo,Mnguni,38,North West,Private Banking,2018-05-08,692
+193,Naledi,Buthelezi,44,Mpumalanga,Business Banking,2023-07-02,627
+194,Musa,Khumalo,39,KwaZulu-Natal,Retail,2021-01-31,555
+195,Katlego,Cele,54,Limpopo,Retail,2024-09-12,552
+196,Katlego,Tshabalala,25,Western Cape,Student,2025-04-20,631
+197,Musa,Skosana,65,Eastern Cape,Retail,2020-07-24,505
+198,Mpho,Tshabalala,65,Western Cape,Retail,2021-07-04,736
+199,Thandeka,Molefe,42,KwaZulu-Natal,Business Banking,2023-04-27,805
+200,Sipho,Tshabalala,25,Limpopo,Student,2024-03-28,719
